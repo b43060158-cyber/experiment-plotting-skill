@@ -1,0 +1,13 @@
+skill: experiment-plotting
+cases:
+  should_trigger:
+    - "Make this Matplotlib results chart publication-ready for a 3.5-inch paper column."
+    - "These two exported PDFs specify the same font but look different in my manuscript. Diagnose the scale mismatch."
+    - "Regenerate this grouped bar chart with grayscale-safe texture patterns and a restrained blue palette."
+    - "Export the figure as a vector PDF and a 600 DPI PNG, keeping every plotted value unchanged."
+  should_ask_for_missing_input:
+    - "Please fix my paper figure, but I have not provided the source plotting script or data."
+  should_not_trigger:
+    - "Generate a decorative watercolor illustration for my paper cover."
+    - "Remove an object from this photograph."
+    - "Analyze whether the reported experimental result is statistically significant."

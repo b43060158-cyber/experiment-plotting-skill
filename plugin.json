@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "experiment-plotting",
+  "version": "0.1.0",
+  "description": "Create and revise publication-ready experimental figures from source plotting code and original data.",
+  "author": {
+    "name": "b43060158-cyber",
+    "url": "https://github.com/b43060158-cyber"
+  },
+  "homepage": "https://github.com/b43060158-cyber/experiment-plotting-skill",
+  "repository": "https://github.com/b43060158-cyber/experiment-plotting-skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skill",
+    "academic",
+    "data-visualization",
+    "figures",
+    "matplotlib",
+    "paper",
+    "plotting",
+    "research"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Experiment Plotting",
+        "shortDescription": "Paper-ready experiment plots",
+        "longDescription": "Create or revise paper-ready experimental result figures from source plotting code and original data. The workflow preserves data semantics, targets final physical figure dimensions, exports vector PDF and high-resolution PNG, and verifies page size, embedded fonts, labels, legends, clipping, and whitespace. It is designed for researchers and engineers preparing compact manuscript figures and does not replace source-based plotting with decorative raster editing.",
+        "developerName": "b43060158-cyber",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Create publication-ready experimental figures",
+          "Revise source plotting code without changing data",
+          "Export vector PDF and 600 DPI PNG",
+          "Verify physical dimensions and embedded fonts"
+        ],
+        "websiteURL": "https://github.com/b43060158-cyber/experiment-plotting-skill",
+        "privacyPolicyURL": "https://github.com/b43060158-cyber/experiment-plotting-skill/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/b43060158-cyber/experiment-plotting-skill/blob/main/TERMS.md",
+        "supportURL": "https://github.com/b43060158-cyber/experiment-plotting-skill/issues",
+        "defaultPrompt": [
+          "Use Experiment Plotting to turn my results chart into a compact single-column paper figure without changing the data.",
+          "Use Experiment Plotting to diagnose why these two PDF figures have mismatched effective font sizes."
+        ],
+        "brandColor": "#5278B8",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

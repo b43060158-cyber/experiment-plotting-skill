@@ -1,0 +1,5 @@
+interface:
+  display_name: "实验绘图"
+  short_description: "Publication-ready experimental Main Results figures"
+  brand_color: "#5278B8"
+  default_prompt: "Use $experiment-plotting to create a compact single-column Main Results figure from my experiment data."

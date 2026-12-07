@@ -1,0 +1,31 @@
+font.family: serif
+font.serif: Times New Roman, Times, STIXGeneral
+font.size: 6.5
+
+figure.figsize: 3.5, 2.6
+figure.titlesize: 8.5
+figure.titleweight: bold
+
+axes.labelsize: 7.5
+axes.linewidth: 0.6
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+
+xtick.labelsize: 6.2
+ytick.labelsize: 6.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+
+legend.fontsize: 6.2
+legend.frameon: False
+
+grid.linestyle: --
+grid.linewidth: 0.45
+grid.alpha: 0.28
+
+pdf.fonttype: 42
+ps.fonttype: 42
+savefig.dpi: 600
