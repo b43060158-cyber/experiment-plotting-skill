@@ -1,5 +1,7 @@
 # Experiment Plotting Skill
 
+[![skills.sh](https://skills.sh/b/b43060158-cyber/experiment-plotting-skill)](https://skills.sh/b43060158-cyber/experiment-plotting-skill/experiment-plotting)
+
 An open Agent Skill for creating and revising publication-ready experimental figures from source plotting code and original data.
 
 It is intentionally opinionated about the details that are easy to miss in paper figures: final physical size, effective font size after document scaling, compact title/legend spacing, vector export, embedded fonts, and same-DPI visual verification.
